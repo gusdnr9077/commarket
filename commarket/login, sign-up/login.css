@@ -1,0 +1,72 @@
+ body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* 헤더 */
+    header {
+      width: 100%;
+      background-color: white;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      padding: 15px 30px;
+      font-size: 22px;
+      font-weight: bold;
+      color: #333;
+      text-align: left;
+    }
+
+    /* 메인 컨텐츠 */
+    main {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .login-box {
+      background: #fff;
+      padding: 30px; /* 안쪽 여백 */
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+      text-align: center;
+      width: 100%;
+      max-width: 450px;
+    }
+
+.btn {
+  display: block;
+  width: 100%;    /* login-box 안쪽 padding까지 고려한 100% */
+  padding: 18px;
+  margin: 15px 0;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  box-sizing: border-box; /* padding 포함한 크기 계산 */
+}
+
+
+    .btn-naver {
+      background-color: #03c75a;
+      color: white;
+    }
+
+    .btn-kakao {
+      background-color: #fee500;
+      color: #3c1e1e;
+    }
+
+    .btn-phone {
+      background-color: white;
+      color: black;
+      border: 1px solid #ccc;
+    }
+
+    .btn:hover {
+      opacity: 0.9;
+    }

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>Commaret - 마이페이지</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f5f5f5;
+      display: flex;
+    }
+
+    /* 사이드바 */
+    .sidebar {
+      width: 220px;
+      background-color: #f0eaea;
+      height: 100vh;
+      padding: 30px 20px;
+      box-sizing: border-box;
+    }
+
+    .sidebar h2 {
+      font-size: 20px;
+      margin-bottom: 30px;
+    }
+
+    .sidebar p {
+      font-size: 16px;
+      margin: 10px 0;
+    }
+
+    .sidebar p b {
+      display: inline-block;
+      width: 60px;
+    }
+
+    .sidebar .menu {
+      margin-top: 30px;
+    }
+
+    .sidebar .menu a {
+      display: block;
+      font-weight: bold;
+      text-decoration: none;
+      color: black;
+      margin: 12px 0;
+    }
+
+    /* 메인 영역 */
+    .main {
+      flex: 1;
+      background-color: #fff;
+      padding: 40px;
+      display: flex;
+      flex-direction: column;  /* 세로 배치 */
+    }
+
+    .profile {
+      display: flex;
+      align-items: center;
+      margin-bottom: 20px;
+    }
+
+    .profile-pic {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      background-color: #ccc;
+      margin-right: 20px;
+    }
+
+    .profile-info h3 {
+      margin: 0;
+      font-size: 18px;
+    }
+
+    .profile-info p {
+      margin: 5px 0;
+      font-size: 15px;
+      color: #555;
+    }
+
+    .products {
+      margin-top: auto; /* 👈 화면 아래쪽으로 밀어내기 */
+    }
+
+    .products h3 {
+      margin-bottom: 20px;
+    }
+
+    .product-list {
+      display: flex;
+      gap: 20px;
+    }
+
+    .product {
+      width: 120px;
+      height: 160px;
+      background-color: #efefef;
+      border-radius: 8px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .product .image {
+      width: 80px;
+      height: 80px;
+      border: 1px dashed #aaa;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+
+    .product p {
+      margin: 5px 0;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <!-- 왼쪽 사이드바 -->
+  <div class="sidebar">
+    <h2>마이페이지</h2>
+    <p><b>학번 :</b> 00000</p>
+    <p><b>이름 :</b> 000</p>
+
+    <div class="menu">
+      <a href="#">거래 후기</a>
+      <a href="#">정보수정</a>
+      <a href="#">로그아웃</a>
+    </div>
+  </div>
+
+  <!-- 오른쪽 메인 -->
+  <div class="main">
+    <div class="profile">
+      <div class="profile-pic"></div>
+      <div class="profile-info">
+        <h3>내 프로필</h3>
+        <p>거래 횟수 : 00</p>
+      </div>
+    </div>
+
+    <div class="products">
+      <h3>내 상품</h3>
+      <div class="product-list">
+        <div class="product">
+          <div class="image"></div>
+          <p>판매 물품</p>
+          <p>가격 : 00000</p>
+        </div>
+        <div class="product">
+          <div class="image"></div>
+          <p>판매 물품</p>
+          <p>가격 : 00000</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
